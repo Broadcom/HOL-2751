@@ -43,17 +43,17 @@ A desktop-based TOTP client has been loaded into this lab and populated with the
 ### === Module 1 ===
 
 Credentials for HyperArmor Management Console:
-User name: admin
-User name: viewer
+* User name: admin
+* User name: viewer
 
 For default ESX Host SSH:
-User name: root
+* User name: root
 
 For vCenter Server Administration Console:
-User name: root
+* User name: root
 
 For the vSphere Client, use:
-User name: administrator@vsphere.local
+* User name: administrator@vsphere.local
 
 ### === Module 2 ===
 
