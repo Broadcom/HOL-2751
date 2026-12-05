@@ -9,16 +9,6 @@
 \_| |_/\__,_|_| |_|\__,_||___/ \___/|_| |_| \_____/\__,_||_.__/|___/
 ```
 
-## REMOVE THIS BLOCK BEFORE PUBLISHING
-
-THIS IS AN EXAMPLE. REPLACE THIS WITH YOUR OWN README.md using the pattern below.
-
-This is customer facing so please make it look professional. Thanks.
-
-This file can be updated and will be copied to the console desktop at startup.
-
-> **NOTE:** this file is public so NEVER include passwords. The official HOL Password is stored in the PASSWORD.txt that is copied to the console at boot.
-
 ## Lab Details
 
 ```plain
@@ -29,37 +19,58 @@ This file can be updated and will be copied to the console desktop at startup.
 
 ###  Primary benefits of your lab
 
-Provide information about the lab here
+Compromising a single VMware ESX host exposes every workload running on it, and traditional EDR agents 
+cannot install inside ESX because it is not a general-purpose operating system.
+
+Meanwhile, exploit timelines have compressed from weeks to hours, leaving patching and maintenance windows 
+too slow to close exposure gaps on their own, while stolen credentials and weak SSH access remain primary 
+entry points for ransomware. 
+
+VMware HyperArmor addresses these gaps with proactive host-layer defense for VMware Cloud Foundation (VCF) 
+and VMware vSphere Foundation (VVF) on supported ESX releases.
+
 
 ### Featured Product(s)
 
-More detail about your lab: Products/Features covered in this lab.
+More detail about your lab: 
 
-* Product 1
-* Product 2
-* Feature 1
-* Feature 2
+* VMware HyperArmor - Multifactor Authentication for SSH and "known-good" enforcement ESX host security 
 
-Additional notes and "interesting" facts about your lab. (pre-release code, simulated data, etc.)
+A desktop-based TOTP client has been loaded into this lab and populated with the seeds for two test users.
 
 ## Modules
 
-Please record account names for this lab. All acccounts use the standard Hands-on Labs password.
-
 ### === Module 1 ===
 
-Credentials for all vCenter Operations Manager Instances:
-User name: admin
+Credentials for HyperArmor Management Console:
+* User name: admin
+* User name: viewer
+
+For default ESX Host SSH:
+* User name: root
 
 For vCenter Server Administration Console:
-User name: root
+* User name: root
 
 For the vSphere Client, use:
-User name: administrator@vsphere.local
+* User name: administrator@vsphere.local
 
 ### === Module 2 ===
 
-big long command line that nobody wants to type
+Multifactor Authentication for SSH
+
+### === Module 3 ===
+
+Monitoring and Alerts
+
+(add commands here for example "detection" and Event trigger)
+
+### === Module 4 ===
+
+Enforcement
+
+(add commands here for example "blocking" and Event trigger)
+
 
 ## Lab Authors
 
@@ -69,5 +80,5 @@ big long command line that nobody wants to type
 
 ### Captain(s)
 
-* Captain:
+* Captain: Doug Baer
 * Captain:
